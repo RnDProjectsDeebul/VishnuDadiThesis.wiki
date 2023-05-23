@@ -10,3 +10,5 @@
 2. Visual odeometery
 3. Fuse Imu+visual odom+gps -> using EKF
 4. Start report detectors, trackers, maps
+5. 2d to 3D pose estimation. 
+6. perform on both datasets. 
