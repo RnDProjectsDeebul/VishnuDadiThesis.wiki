@@ -11,4 +11,4 @@
 3. Fuse Imu+visual odom+gps -> using EKF
 4. Start report detectors, trackers, maps
 5. 2d to 3D pose estimation. 
-6. perform on both datasets. 
+6. perform fusion on both datasets and give camera odom.  
