@@ -51,3 +51,9 @@
 * Completed environment setup using Docker and created trt files for inference.
 * working on the scripts for the inference time to accuracy experiments. 
 
+## Updates: September 1. 2023
+* EKF fusion did with IMU and GPS. Omitting VO in fusion due to bad performance.
+* Met prof.Hassan and talked about VO, got new inputs to test.
+* Tensorrt models inference and mAP test scripts completed, staring to run the inferences this week. 
+* Problem with UKF fusion, couldn't figure out why too much non-linearity in trajectory. 
+* Report started Evaluation chapter. ( evaluation results and conclusion chapters are left)
